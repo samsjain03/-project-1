@@ -1,0 +1,21 @@
+venv
+app/trained_model
+# Virtual envs
+venv/
+*/venv/
+
+# Trained models
+app/trained_model/
+
+# Python cache
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
